@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#14110E">
+<title>Aqeel &amp; Hana · 10 December 2026</title>
+<meta name="description" content="Together with their families, Aqeel & Hana invite you to celebrate their wedding — 10 December 2026.">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-locked">
+
+<!-- custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"><span class="label">View</span></div>
+
+<!-- 3D + atmosphere -->
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="atmosphere" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ OPENING ============ -->
+<div class="opening" role="dialog" aria-label="Open the wedding invitation">
+  <div class="inner">
+    <p class="eyebrow">Together with their families</p>
+    <h1><span data-groom>Aqeel</span> <em>&amp;</em> <span data-bride>Hana</span></h1>
+    <p class="sub">Request the honour of your presence</p>
+    <button class="open-btn" data-magnetic aria-label="Open invitation">
+      Tap to Open <span class="arw" aria-hidden="true"></span>
+    </button>
+  </div>
+</div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" aria-label="Primary">
+  <a class="brand" href="#home" data-scroll><span data-groom>Aqeel</span> <em>&amp;</em> <span data-bride>Hana</span></a>
+  <ul class="nav-links">
+    <li><a href="#home"    data-scroll>Home</a></li>
+    <li><a href="#story"   data-scroll>Story</a></li>
+    <li><a href="#details" data-scroll>Details</a></li>
+    <li><a href="#venue"   data-scroll>Venue</a></li>
+    <li><a href="#gallery" data-scroll>Gallery</a></li>
+    <li><a href="#rsvp"    data-scroll>RSVP</a></li>
+  </ul>
+  <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+</nav>
+<div class="mobile-menu" aria-hidden="true">
+  <a href="#home"    data-scroll>Home</a>
+  <a href="#story"   data-scroll>Story</a>
+  <a href="#details" data-scroll>Details</a>
+  <a href="#venue"   data-scroll>Venue</a>
+  <a href="#gallery" data-scroll>Gallery</a>
+  <a href="#rsvp"    data-scroll>RSVP</a>
+</div>
+
+<main>
+<!-- ============ 01 HERO ============ -->
+<header class="hero" id="home">
+  <p class="eyebrow">The Wedding of</p>
+  <h1 class="display">
+    <span data-groom>Aqeel</span>
+    <span class="amp">&amp;</span>
+    <span data-bride>Hana</span>
+  </h1>
+  <p class="tagline">are getting married</p>
+  <p class="date"><span>10 • 12 • 2026</span><span>·</span><span>12:30 PM</span></p>
+  <div class="scroll-cue" aria-hidden="true"><span class="bar"></span>Scroll</div>
+</header>
+
+<!-- ============ 02 STORY ============ -->
+<section class="section light story" id="story">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-reveal>Our Story</p>
+      <h2 class="display reveal-line"><span>How our forever began</span></h2>
+    </div>
+    <div class="timeline-story" data-stagger>
+      <article class="chapter">
+        <span class="num">i.</span>
+        <h3>How We Met</h3>
+        <p>Two lives moving on separate paths crossed on an ordinary afternoon — the kind of meeting that seems small at first, and then turns out to change everything.</p>
+      </article>
+      <article class="chapter">
+        <span class="num">ii.</span>
+        <h3>How We Fell in Love</h3>
+        <p>Long conversations that stretched past midnight, quiet walks, and a hundred small moments that slowly, certainly, became something we could no longer imagine living without.</p>
+      </article>
+      <article class="chapter">
+        <span class="num">iii.</span>
+        <h3>The Moment We Knew</h3>
+        <p>There was no grand announcement — only a calm, shared understanding that this was it. That the person beside us was the one we wanted for every season ahead.</p>
+      </article>
+      <article class="chapter">
+        <span class="num">iv.</span>
+        <h3>And Now, Forever</h3>
+        <p>So we invite you to stand with us as two stories become one, and we say the words that begin the rest of our lives together.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 03 COUPLE ============ -->
+<section class="section dark couple">
+  <div class="wrap">
+    <div class="head" style="text-align:center;margin-bottom:clamp(2.5rem,7vh,4.5rem)">
+      <p class="eyebrow" data-reveal>The Couple</p>
+    </div>
+    <div class="grid">
+      <figure data-parallax>
+        <div class="photo"><img data-portrait="groom" alt="Portrait of Aqeel" loading="lazy"></div>
+        <figcaption class="who">
+          <div class="name" data-groom>Aqeel</div>
+          <div class="role">The Groom</div>
+        </figcaption>
+      </figure>
+      <div class="amp">&amp;</div>
+      <figure data-parallax>
+        <div class="photo"><img data-portrait="bride" alt="Portrait of Hana" loading="lazy"></div>
+        <figcaption class="who">
+          <div class="name" data-bride>Hana</div>
+          <div class="role">The Bride</div>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 DETAILS + COUNTDOWN ============ -->
+<section class="section dark details" id="details" data-countdown>
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-reveal>The Celebration</p>
+      <h2 class="display reveal-line"><span>Wedding Ceremony</span></h2>
+      <p class="dt" data-reveal>10 December 2026 · 12:30 PM</p>
+    </div>
+
+    <div class="cards" data-stagger>
+      <div class="card"><div class="k">Date</div><div class="v">10 Dec<small>2026</small></div></div>
+      <div class="card"><div class="k">Time</div><div class="v">12:30<small>in the afternoon</small></div></div>
+      <div class="card"><div class="k">Venue</div><div class="v">The Grand<small>Ballroom</small></div></div>
+      <div class="card"><div class="k">Dress Code</div><div class="v">Formal<small>Elegant tones</small></div></div>
+    </div>
+
+    <div class="countdown" data-cd="wrap-1" aria-live="polite">
+      <div class="cd-unit" data-cd="days"><div class="cd-num">00</div><div class="cd-label">Days</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit" data-cd="hours"><div class="cd-num">00</div><div class="cd-label">Hours</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit" data-cd="minutes"><div class="cd-num">00</div><div class="cd-label">Minutes</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit" data-cd="seconds"><div class="cd-num">00</div><div class="cd-label">Seconds</div></div>
+    </div>
+    <p class="cd-done" data-cd-done style="display:none">Today, We Begin Forever.</p>
+  </div>
+</section>
+
+<!-- ============ 05 VENUE ============ -->
+<section class="section light venue" id="venue">
+  <div class="wrap grid">
+    <div>
+      <p class="eyebrow" data-reveal>The Venue</p>
+      <h2 class="display reveal-line"><span>The Grand Ballroom</span></h2>
+      <address data-reveal>
+        Water's Edge<br>316 Ethul Kotte Road<br>Battaramulla, Sri Lanka
+      </address>
+      <a class="btn" data-directions data-magnetic target="_blank" rel="noopener" href="#">
+        Get Directions <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <div class="map-frame" data-reveal>
+      <div class="map-fallback">Loading map…</div>
+      <iframe title="Wedding venue location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 TIMELINE ============ -->
+<section class="section dark tl">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-reveal>The Day</p>
+      <h2 class="display reveal-line"><span>Order of Events</span></h2>
+    </div>
+    <div class="tl-list" data-stagger>
+      <div class="tl-item"><div class="tl-time">12:30 PM</div><div class="tl-text"><div class="t">Guests Arrival</div><div class="d">Welcome drinks &amp; seating</div></div></div>
+      <div class="tl-item"><div class="tl-time">01:00 PM</div><div class="tl-text"><div class="t">Wedding Ceremony</div><div class="d">The vows &amp; blessings</div></div></div>
+      <div class="tl-item"><div class="tl-time">02:00 PM</div><div class="tl-text"><div class="t">Photography</div><div class="d">Portraits with family &amp; friends</div></div></div>
+      <div class="tl-item"><div class="tl-time">02:30 PM</div><div class="tl-text"><div class="t">Lunch Reception</div><div class="d">Dining &amp; celebration</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 GALLERY ============ -->
+<section class="section light gallery" id="gallery">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow" data-reveal>Moments</p>
+      <h2 class="display reveal-line"><span>A Glimpse of Us</span></h2>
+    </div>
+    <div class="grid-gallery" data-stagger>
+      <figure class="g-item"><img alt="Wedding moment 1" loading="lazy"></figure>
+      <figure class="g-item"><img alt="Wedding moment 2" loading="lazy"></figure>
+      <figure class="g-item"><img alt="Wedding moment 3" loading="lazy"></figure>
+      <figure class="g-item"><img alt="Wedding moment 4" loading="lazy"></figure>
+      <figure class="g-item"><img alt="Wedding moment 5" loading="lazy"></figure>
+      <figure class="g-item"><img alt="Wedding moment 6" loading="lazy"></figure>
+      <figure class="g-item"><img alt="Wedding moment 7" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 08 COUNTDOWN (cinematic) ============ -->
+<section class="section dark details" data-countdown style="text-align:center">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>The Wait</p>
+    <h2 class="display reveal-line" style="font-size:clamp(2.4rem,9vw,5rem);margin-top:1rem"><span>Counting Down To Forever</span></h2>
+    <div class="countdown" data-cd="wrap-2" style="margin-top:clamp(2.5rem,6vh,4rem)" aria-live="polite">
+      <div class="cd-unit" data-cd="days"><div class="cd-num">00</div><div class="cd-label">Days</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit" data-cd="hours"><div class="cd-num">00</div><div class="cd-label">Hours</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit" data-cd="minutes"><div class="cd-num">00</div><div class="cd-label">Minutes</div></div>
+      <div class="cd-sep">:</div>
+      <div class="cd-unit" data-cd="seconds"><div class="cd-num">00</div><div class="cd-label">Seconds</div></div>
+    </div>
+    <p class="cd-done" data-cd-done style="display:none">Today, We Begin Forever.</p>
+  </div>
+</section>
+
+<!-- ============ 09 RSVP ============ -->
+<section class="section dark rsvp" id="rsvp">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>RSVP</p>
+    <h2 class="display reveal-line"><span>Will You Join Us?</span></h2>
+    <p class="lead" data-reveal>Your reply helps us prepare a seat for you at our table.</p>
+    <div class="rsvp-actions" data-reveal>
+      <button class="btn btn-solid" data-magnetic data-rsvp-open>Yes, I'll Be There</button>
+      <button class="btn" data-magnetic data-wishes>Send Wishes</button>
+    </div>
+
+    <div class="rsvp-form">
+      <div class="field">
+        <label for="r-name">Your Name</label>
+        <input id="r-name" name="name" type="text" autocomplete="name" placeholder="Full name">
+      </div>
+      <div class="field">
+        <label for="r-att">Attendance</label>
+        <select id="r-att" name="attendance">
+          <option value="Joyfully accepts">Joyfully accepts</option>
+          <option value="Regretfully declines">Regretfully declines</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="r-guests">Number of Guests</label>
+        <input id="r-guests" name="guests" type="number" min="1" max="10" value="1">
+      </div>
+      <div class="field">
+        <label for="r-msg">A Message (optional)</label>
+        <textarea id="r-msg" name="message" placeholder="Share a wish for the couple…"></textarea>
+      </div>
+      <button class="btn btn-solid" data-magnetic data-rsvp-send style="width:100%;justify-content:center">Send RSVP</button>
+      <p class="rsvp-note" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 10 FINAL ============ -->
+<section class="final dark">
+  <p class="lead reveal-line"><span>Your presence will make our day even more special.</span></p>
+  <h2 class="display"><span data-groom>Aqeel</span> <em>&amp;</em> <span data-bride>Hana</span></h2>
+  <p class="date">10 December 2026</p>
+  <p class="love">With Love</p>
+</section>
+</main>
+
+<footer class="footer">Designed with love · Aqeel &amp; Hana · MMXXVI</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div class="lightbox" tabindex="-1" aria-label="Photo viewer">
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" aria-label="Previous photo">‹</button>
+  <div class="lb-stage"><img alt="Selected wedding photo"></div>
+  <button class="lb-btn lb-next" aria-label="Next photo">›</button>
+  <div class="lb-count"></div>
+</div>
+
+<!-- Libraries (feature-detected in script.js; site degrades gracefully) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lenis/1.1.13/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
